@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Onboarding Gerdau - Trademaster</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;700&display=swap" rel="stylesheet">
+    
+    <style>
+        html {
+            scroll-behavior: smooth;
+            scroll-padding-top: 90px;
+        }
+
+        body {
+            font-family: 'Poppins', Arial, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            background-color: #f8f9fa;
+            color: #343a40;
+        }
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: auto;
+            overflow: hidden;
+            padding: 20px 0;
+        }
+        header {
+            background: #00A2A4;
+            color: #ffffff;
+            padding: 2.5rem 1rem;
+            text-align: center;
+            border-bottom: 5px solid #005E6E;
+        }
+        .header-logo {
+            max-width: 200px;
+            height: auto;
+            margin-bottom: 10px;
+        }
+        
+        header .subtitle {
+            font-size: 1.6em;
+            font-weight: 300;
+            letter-spacing: 1.5px;
+            margin-top: 15px;
+            background: linear-gradient(90deg, #00d2e4, #5cffc5);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+        
+        nav {
+            background: #343a40;
+            padding: 1rem;
+            text-align: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+        nav a {
+            color: #ffffff;
+            text-decoration: none;
+            padding: 10px 15px;
+            margin: 0 5px;
+            border-radius: 5px;
+            transition: background-color 0.3s;
+        }
+        nav a:hover,
+        nav a.active {
+            background-color: #00A2A4;
+        }
+        .section {
+            background: #ffffff;
+            padding: 25px;
+            margin: 20px 0;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        .section h2 {
+            color: #005E6E;
+            border-bottom: 2px solid #00A2A4;
+            padding-bottom: 10px;
+            margin-top: 0;
+        }
+        .grid-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+            margin-top: 20px;
+        }
+        .card {
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 8px;
+            border-left: 5px solid #00A2A4;
+        }
+        .card h3 {
+            margin-top: 0;
+            color: #005E6E;
+        }
+        
+        .product-logo {
+            width: 180px;
+            height: 80px;
+            object-fit: contain;
+            display: block;
+            margin: 0 auto 15px auto;
+        }
+        
+        ul {
+            list-style: none;
+            padding: 0;
+        }
+        ul li {
+            background: url('data:image/svg+xml;charset=UTF-8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="%2300A2A4"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>') no-repeat left center;
+            background-size: 20px;
+            padding-left: 30px;
+            margin-bottom: 10px;
+        }
+        .flow-diagram {
+            text-align: center;
+            padding: 20px;
+            background: #f8f9fa;
+            border-radius: 8px;
+            margin-top: 20px;
+        }
+         .flow-diagram .step {
+            display: inline-block;
+            margin: 0 10px;
+            font-weight: bold;
+        }
+         .flow-diagram .arrow {
+            display: inline-block;
+            font-size: 1.5em;
+            color: #00A2A4;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <img src="logoTrade.png" alt="Trademaster Logo" class="header-logo">
+            <p class="subtitle">Parceria Estratégica Gerdau.</p>
+        </div>
+    </header>
+
+    <nav>
+        <a href="#geral" class="active">Visão Geral</a>
+        <a href="#parceria">Parceria</a>
+        <a href="#canais">Canais de Venda</a>
+        <a href="#atendimento">Atendimento</a>
+        <a href="#dados">Dados e Análises</a>
+    </nav>
+
+
+    <main class="container">
+        
+        <section id="geral" class="section">
+            <h2>Sobre a Gerdau</h2>
+            <p>A Gerdau é o principal cliente da Trademaster, com uma parceria de longa data e um volume expressivo de operações. A seguir, alguns dados corporativos da empresa:</p>
+            <div class="grid-container">
+                <div class="card">
+                    <h3>Dados Corporativos</h3>
+                    <ul>
+                        <li><strong>Origem:</strong> Brasil </li>
+                        <li><strong>Fundação:</strong> 16 de janeiro de 1901 </li>
+                        <li><strong>Fundador:</strong> João e Hugo Gerdau </li>
+                        <li><strong>Sede mundial:</strong> São Paulo, Brasil </li>
+                        <li><strong>Capital aberto:</strong> Sim (1947) </li>
+                        <li><strong>CEO:</strong> Gustavo Werneck </li>
+                        <li><strong>Faturamento:</strong> R$ 43.8 bilhões (2020) </li>
+                        <li><strong>Lucro:</strong> R$ 2.4 bilhões (2020) </li>
+                        <li><strong>Valor de mercado:</strong> US$ 43.6 bilhões (março/2021) </li>
+                        <li><strong>Presença global:</strong> + 100 países </li>
+                        <li><strong>Funcionários:</strong> 31.000 </li>
+                        <li><strong>Segmento:</strong> Siderurgia </li>
+                        <li><strong>Principais produtos:</strong> Aços, pregos, arames e vergalhões</li>
+                        <li><strong>Concorrentes diretos:</strong> Aperam, ArcelorMittal, CSN, Sinobras, ThyssenKrupp, Usiminas e Villares Metals</li>
+                    </ul>
+                </div>
+                <div class="card">
+                    <h3>Histórico da Parceria</h3>
+                    <p>A parceria com a Trademaster tem evoluído ao longo dos anos, com destaque para o período da pandemia, quando o faturamento atingiu 40 milhões. Após a pandemia, com a reestruturação da área comercial, a participação da Trademaster no faturamento das filiais da Gerdau chegou a 80%. Atualmente, a participação está entre 55% e 58%.</p>
+                    <h3>Oportunidades</h3>
+                    <p>O próximo passo estratégico é a expansão da parceria para a Gerdau Usinas, buscando replicar o sucesso já alcançado com a Comercial Gerdau.</p>
+                </div>
+            </div>
+        </section>
+
+         <section id="parceria" class="section">
+            <h2>Trademaster e Gerdau</h2>
+            
+            <h3>Comercial Gerdau</h3>
+            <div class="grid-container">
+                <div class="card">
+                   <p>A parceria com a Comercial Gerdau já dura 8 anos e conta com um processo integrado. A Comercial Gerdau possui 75 lojas no Brasil e representa 25% do volume da Gerdau. O faturamento médio com a Trademaster é de 300 milhões.</p>
+                </div>
+
+                <div class="card">
+                    <h3>Gerdau Usinas</h3>
+                    <p>As negociações com a Gerdau Usinas iniciaram em abril de 2023, com um processo manual em fase de teste. A Gerdau Usinas possui 10 unidades produtivas e representa 75% do volume da Gerdau.</p>
+                </div>
+            </div>
+
+            <h3>Produto no Mercado e Concorrência</h3>
+             <div class="grid-container">
+                <div class="card">
+                    <p>A concorrência tem investido em prazo como ferramenta de marketing e vendas. A proposta é fortalecer a solução “Cartão Gerdau”. Concorrentes como ArcelorMittal e Usiminas já oferecem soluções de crédito similares.</p>
+                </div>
+            </div>
+        </section>
+        
+        <section id="canais" class="section">
+            <h2>Canais de Venda Gerdau</h2>
+            <div class="grid-container">
+                <div class="card">
+                    <h3>Comercial</h3>
+                    <p>Canal próprio de distribuição da Gerdau (API), com 75 filiais e abrangência nacional. A participação da Trademaster no faturamento total é de 60% a 78% no canal LMC. Sponsors: Jefferson Marko (Diretor Canal) e Rodrigo Ludwig (Gerente de Vendas e Mkt), Martelli (Gerente Adm.).</p>
+                </div>
+                <div class="card">
+                    <h3>Direta</h3>
+                    <p>Venda da Usina de aço para clientes de grandes volumes na linha. Sponsors: Carlos (diretor canal) e Douglas (Gerente de mkt). Atualmente, o processo de integração está em fase de negociação, aguardando a liberação para 25 novos clientes.</p>
+                </div>
+                 <div class="card">
+                    <h3>Aços Especiais</h3>
+                    <p>Venda de produtos de aço customizados de alto valor agregado e em grandes volumes (Manual Portal). Sponsors: Senra (diretor canal) e Soraia (Gerente Keyaccount). Em processo de tentativa de novo cliente teste.</p>
+                </div>
+                <div class="card">
+                    <h3>G2 Base</h3>
+                    <p>Empresa de serviço de fundação da Gerdau (Manual Portal VD). Sponsors: Baldino (CEO) e Fábio (Gerente de supply). A primeira operação de venda do produto foi realizada via portal G2Base.</p>
+                </div>
+                <div class="card">
+                    <h3>Construção Metálica</h3>
+                    <p>Canal dedicado aos novos modelos de construção civil com exclusividade em linhas de produtos. Sponsors: Marco Machado (Gerente de Mkt em metálicos). Projeto fornecedor/cliente que atendem às demandas das obras de metálicos.</p>
+                </div>
+            </div>
+        </section>
+        <section id="atendimento" class="section">
+            <h2>Estrutura de Atendimento</h2>
+            
+            <h3>Canais de Atendimento</h3>
+            <p>O atendimento é realizado através de múltiplos canais para garantir agilidade e eficiência:</p>
+            <ul>
+                 <li>App trade+ [cite: 43]</li>
+                 <li>Canal Off – Atendimento da Gerdau</li>
+                 <li>Canal On – Atendimento de Operações (CPG)</li>
+            </ul>
+
+            <h3>Funções do Time</h3>
+            <div class="grid-container">
+                <div class="card">
+                    <h4>Principais Atividades</h4>
+                    <ul>
+                         <li>Vinculação de BPs</li>
+                         <li>Lançamento das RCs</li>
+                         <li>Prorrogação de boletos</li>
+                         <li>Envio de segunda via</li>
+                         <li>Atualizações no SAP</li>
+                         <li>Atendimentos gerais para as equipes de vendas da filiais</li>
+                    </ul>
+                </div>
+                <div class="card">
+                    <h4>Suporte e Benefícios</h4>
+                    <ul>
+                         <li>Rota de visitas em clientes</li>
+                         <li>Treinamento das equipes de vendas das filiais</li>
+                         <li>Acompanhamento dos indicadores de utilização de crédito com gestores</li>
+                         <li>Preparação das defesas de clientes para envio de comitê de crédito</li>
+                         <li>Envio de bases de clientes com limites de crédito disponíveis (trabalho com inativos)</li>
+                         <li>Reuniões com gerentes regionais para alinhamento de estratégias de liberação de crédito</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <h3>Organograma</h3>
+             <div class="card">
+                <img src="Screenshot_2.png" alt="Organograma" style="width:100%">
+            </div>
+        </section>
+        <section id="dados" class="section">
+            <h2>Dados e Análises</h2>
+            <p>A análise de dados é fundamental para a gestão da parceria com a Gerdau, fornecendo insights para as áreas comercial e financeira. A seguir, alguns dos principais indicadores e análises realizadas:</p>
+
+            <h3>Principais Dados Solicitados</h3>
+            <div class="grid-container">
+                <div class="card">
+                    <h4>Para a Área Comercial</h4>
+                    <ul>
+                         <li>Booking e positivação total (YTD)</li>
+                         <li>Percentual de Booking por segmento</li>
+                         <li>Evolução de clientes únicos (novos x recorrentes)</li>
+                         <li>Inadimplência total, por segmento, regional e filial</li>
+                         <li>Potencial da base (clientes inativos, novos, recorrentes)</li>
+                         <li>Taxa de churn mensal</li>
+                         <li>Aumento da curva de frequência</li>
+                    </ul>
+                </div>
+                <div class="card">
+                    <h4>Para a Área Financeira</h4>
+                    <ul>
+                         <li>Booking e positivação (Comercial e Usinas)</li>
+                         <li>Inadimplência total (Comercial + Usinas)</li>
+                         <li>Inadimplência por unidade de negócio (com e sem perda)</li>
+                    </ul>
+                </div>
+            </div>
+            <br>
+            <h3>Exemplos de Análises</h3>
+            <div class="grid-container">
+                <div class="card">
+                    <h4>Evolução de Clientes Únicos</h4>
+                    <p>Houve uma queda de 4% no número de clientes únicos em 2024, interrompendo uma série de crescimento desde 2019. Os clientes novos representaram 25% do total.</p>
+                </div>
+                <div class="card">
+                    <h4>Taxa de Churn</h4>
+                    <p>Considerando a inativação de 3 meses, a taxa de churn teve uma redução de 17% de 2024 para 2025. A taxa média em 2025 é de 18,23%, contra 21,87% em 2024.</p>
+                </div>
+                 <div class="card">
+                    <h4>Curva de Frequência</h4>
+                    <p>O trabalho de recorrência nas filiais tem gerado ganhos na curva de frequência de compra dos clientes, resultando em um faturamento adicional de R$ 217.363.481.</p>
+                </div>
+                 <div class="card">
+                    <h4>Faturamento por Regional</h4>
+                    <p>Em agosto de 2025, a regional Sudeste teve o terceiro maior volume de faturamento, apesar de uma queda de 30% em relação ao mesmo período do ano anterior. A maior queda foi na regional Sul, com -42%.</p>
+                </div>
+                 <div class="card">
+                    <h4>Utilização de Limite de Crédito</h4>
+                    <p>Em agosto, o percentual de utilização de clientes com limites liberados foi de 9% na regional.</p>
+                </div>
+            </div>
+        </section>
+        
+    </main>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            const sections = document.querySelectorAll("section[id]");
+            const navLinks = document.querySelectorAll("nav a");
+
+            const onScroll = () => {
+                const scrollPosition = window.scrollY;
+                let activeSectionId = null;
+                for (let i = sections.length - 1; i >= 0; i--) {
+                    const section = sections[i];
+                    if (section.offsetTop <= scrollPosition + 100) {
+                        activeSectionId = section.id;
+                        break;
+                    }
+                }
+                navLinks.forEach(link => {
+                    link.classList.remove("active");
+                    if (link.hash === `#${activeSectionId}`) {
+                        link.classList.add("active");
+                    }
+                });
+            };
+
+            window.addEventListener("scroll", onScroll);
+        });
+    </script>
+
+</body>
+</html>
